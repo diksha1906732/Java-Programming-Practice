@@ -13,6 +13,9 @@ This repository contains Java programs that I have written while learning and pr
 - Arrays (1D Arrays)
 - Strings
 - String Methods
+- Exception Handling
+- Object Oriented Programming
+- Java Collections
 
 ## 💻 Technologies Used
 
